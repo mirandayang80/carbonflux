@@ -1,3 +1,5 @@
+The README.md is from the original paper
+
 # CarbonFluxBench: A Global Benchmark for Upscaling of Carbon Fluxes Using Zero-Shot Learning
 
 <p align="center">
